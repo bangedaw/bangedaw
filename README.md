@@ -1,13 +1,14 @@
 <div align="center">
 
-# 👋 Hello, I'm Bangedaw
+<img src="./assets/banner.svg" alt="Bangedaw banner" width="100%" />
 
-*Developer | Builder | Enthusiast*
+<a href="https://github.com/bangedaw">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=FFFFFF&background=000000&center=true&vCenter=true&width=620&height=55&lines=Welcome+to+my+profile!;Building+clean+%26+reliable+software;Always+learning+something+new" alt="Typing SVG" />
+</a>
 
 <br>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=bangedaw&theme=highcontrast&hide_border=true&card_width=100&side=left&border_radius=5)](https://git.io/streak-stats)
-[![Profile Views](https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20Views&color=black&style=flat-square&labelColor=000000)](https://komarev.com/ghpvc/?username=bangedaw)
+<img src="https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20Views&color=black&style=flat-square&labelColor=000000" alt="Profile Views" />
 
 </div>
 
