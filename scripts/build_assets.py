@@ -438,12 +438,27 @@ def card(key, title, lines, chips, accent, vis):
 
 
 # ── 6. Connect buttons ─────────────────────────────────────────────────────
+def globe(accent):
+    """Spinning wireframe globe (40×40) for links without a brand logo."""
+    meridians = "".join(
+        f'<ellipse cx="20" cy="20" rx="17" ry="17" stroke="{accent}" stroke-width="1.6">'
+        f'<animate attributeName="rx" values="17;0;17" dur="3s" begin="-{k*1.5}s" repeatCount="indefinite"/></ellipse>'
+        for k in range(2)
+    )
+    return (
+        f'<rect width="40" height="40" rx="9" fill="{BG2}"/>'
+        f'<circle cx="20" cy="20" r="17" stroke="{accent}" stroke-width="2" filter="url(#glow)"/>{meridians}'
+        f'<path d="M3 20 H37 M6 11.5 H34 M6 28.5 H34" stroke="{accent}" stroke-width="1.3" opacity=".8"/>'
+    )
+
+
 def button(name, label, accent):
     W, H = 260, 70
+    glyph = globe(accent) if name == "globe" else icon(name, 40)
     body = f"""<defs>{GLOW}</defs>
 <rect class="glowb" x="4" y="4" width="{W-8}" height="{H-8}" rx="16" fill="{BG}" stroke="{accent}" stroke-width="2.5" filter="url(#glow)"/>
 <rect x="4" y="4" width="{W-8}" height="{H-8}" rx="16" fill="{BG}" stroke="{accent}" stroke-width="2"/>
-<g transform="translate(18,15)">{icon(name, 40)}</g>
+<g transform="translate(18,15)">{glyph}</g>
 <text x="74" y="43" font-family="{MONO}" font-size="19" font-weight="800" letter-spacing="1" fill="{WHITE}">{label}<tspan class="cur" fill="{accent}">_</tspan></text>"""
     style = f"""
 .glowb{{animation:g 2s ease-in-out infinite}}@keyframes g{{50%{{opacity:.25}}}}
@@ -485,6 +500,8 @@ def main():
         "footer.svg": footer(),
         "btn-github.svg": button("github", "GITHUB", CYAN),
         "btn-linkedin.svg": button("linkedin", "LINKEDIN", PINK),
+        "btn-instagram.svg": button("instagram", "INSTAGRAM", PURPLE),
+        "btn-portfolio.svg": button("globe", "PORTFOLIO", YELLOW),
     }
     for i, label in enumerate(["WHO_AM_I", "TECH_ORBIT", "PROJECTS", "ACTIVITY", "CONNECT"], 1):
         files[f"h{i}.svg"] = header(f"0{i}", label)

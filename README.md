@@ -44,8 +44,11 @@
 
 <img src="assets/h5.svg" width="100%" alt="05 // CONNECT" />
 
+<a href="https://portofolio.edwardavidd.workers.dev/"><img src="assets/btn-portfolio.svg" alt="Portfolio website" /></a>
 <a href="https://github.com/bangedaw"><img src="assets/btn-github.svg" alt="GitHub" /></a>
+<br>
 <a href="https://www.linkedin.com/in/edwardavidd"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/edwardavidd/"><img src="assets/btn-instagram.svg" alt="Instagram" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=bangedaw&label=PROFILE+VIEWS&color=ff2a6d&style=for-the-badge&labelColor=0d0221" alt="Profile views" />
 
