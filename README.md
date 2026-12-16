@@ -66,3 +66,26 @@
 | [**Project C**](#) | Deskripsi singkat project ketiga Anda. | `React` |
 
 > ✨ *Ganti baris ini dengan project yang sedang kamu bangun atau ingin kamu highlight.*
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/bangedaw)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF)](https://instagram.com/bangedaw)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://x.com/bangedaw)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:bangedaw@example.com)
+
+</div>
+
+---
+
+<div align="center">
+
+*"Simplicity is the soul of efficiency."*
+
+**Thanks for stopping by!** 🖤
+
+</div>
