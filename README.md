@@ -35,7 +35,7 @@
 
 <img src="profile-3d-contrib/profile-cyberpunk.svg" width="100%" alt="3D contribution calendar" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=bangedaw&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=135,0d0221,1a0b3d&title_color=ff2a6d&icon_color=05d9e8&text_color=f2f2ff&ring_color=f9f002" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=bangedaw&show_icons=true&hide_border=true&bg_color=135,0d0221,1a0b3d&title_color=ff2a6d&icon_color=05d9e8&text_color=f2f2ff&ring_color=f9f002" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangedaw&layout=donut&langs_count=6&hide=jupyter%20notebook,tex,makefile,shell,linker%20script&hide_border=true&bg_color=135,0d0221,1a0b3d&title_color=ff2a6d&text_color=f2f2ff" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=bangedaw&hide_border=true&background=0D0221&stroke=1A0B3D&ring=FF2A6D&fire=F9F002&currStreakNum=05D9E8&sideNums=F2F2FF&currStreakLabel=FF2A6D&sideLabels=05D9E8&dates=9D4EDD" alt="GitHub streak" />
