@@ -1,133 +1,90 @@
-<div align="center">
+<h2> Hey there! I'm Edo. <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28"></h2>
+<img align="right" alt="Coding GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
 
-<img src="./assets/banner.svg" alt="Bangedaw banner" width="100%" />
+<h3> 👨🏻‍💻 About Me </h3>
 
-<a href="https://github.com/bangedaw">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=FFFFFF&background=000000&center=true&vCenter=true&width=620&height=55&lines=Welcome+to+my+profile!;Building+clean+%26+reliable+software;Always+learning+something+new" alt="Typing SVG" />
-</a>
+- 🎓 &nbsp; Informatics student at Institut Teknologi Bandung (IF'24).
+- 🔭 &nbsp; Currently building a NetBox-to-Containerlab CI that tests network changes on a digital twin before they go live.
+- 🌐 &nbsp; Enjoy building full-stack apps with Go backends and React + TypeScript frontends.
+- 🤖 &nbsp; Joining data science & ML competitions with PyTorch, gradient boosting, and Transformers.
+- ⚙️ &nbsp; Also like going low-level: built a small OS kernel in C and x86 Assembly.
+- 🧩 &nbsp; Algorithms enthusiast: graph search, pathfinding, and linear algebra in practice.
 
-<br>
+<h3>🛠 Tech Stack</h3>
 
-<img src="https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20Views&color=black&style=flat-square&labelColor=000000" alt="Profile Views" />
+- 💻 &nbsp; Go | TypeScript | JavaScript | Python | Java | C | C++ | SQL | Haskell | Prolog
+- 🌐 &nbsp; React | Next.js | Astro | Vite | Tailwind CSS | shadcn/ui | TanStack Query
+- ⚙️ &nbsp; Gin | Chi | FastAPI | Flask | OpenAPI | JavaFX
+- 🤖 &nbsp; PyTorch | Transformers | scikit-learn | XGBoost | LightGBM | CatBoost | pandas | Polars
+- 🛢 &nbsp; PostgreSQL | MySQL | SQLite
+- 🔧 &nbsp; Docker | Linux | Git | Cloudflare | Azure | Containerlab | NetBox
+- 🧪 &nbsp; Vitest | Playwright | pytest | JUnit | Testcontainers
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,ts,js,py,java,c,cpp,haskell,react,nextjs,astro,vite,tailwind,fastapi,flask,pytorch,sklearn,postgres,mysql,sqlite,docker,linux,git,cloudflare,azure&perline=13&theme=dark" alt="Tech stack icons" />
+</p>
 
----
+<br clear="right">
 
-## 🧑‍💻 About Me
-
-<table>
-  <tr>
-    <td width="60%" valign="top">
-      I'm a developer who enjoys turning ideas into clean, reliable software. I care about
-      thoughtful design, readable code, and shipping things that actually work.
-      <br><br>
-      Outside of code, I'm usually exploring new tools, contributing to open source, or
-      learning something that makes me a better engineer.
-    </td>
-    <td width="40%" valign="top">
-      <b>Currently</b><br>
-      🌱 Exploring modern web &amp; AI integration<br>
-      🎓 Computer Science @ ITB<br>
-      🔧 Building side projects<br>
-      🎯 Shipping scalable software
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-FFFFFF?style=for-the-badge&logo=html5&logoColor=000000)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFFFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFFFFF?style=for-the-badge&logo=javascript&logoColor=000000)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-FFFFFF?style=for-the-badge&logo=react&logoColor=000000)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-FFFFFF?style=for-the-badge&logo=nodedotjs&logoColor=000000)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF)
-
-**Tools &amp; DevOps**
-
-![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=000000)
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-FFFFFF?style=for-the-badge&logo=linux&logoColor=000000)
-![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
-
----
-
-## 📈 Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bangedaw&bg_color=000000&color=FFFFFF&line=FFFFFF&point=A0A0A0&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=8" alt="Activity Graph" width="95%" />
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake.svg" width="95%" />
-</picture>
-
-</div>
-
----
-
-## 📌 Featured Projects
+<h3>🚀 Featured Projects</h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🚀 Project A</b><br>
-      Deskripsi singkat project pertama Anda.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&amp;logo=typescript&amp;logoColor=FFFFFF" alt="TypeScript" />
+      <a href="https://github.com/bangedaw/IF3110_K03_12"><b>🗄️ Database Management Platform</b></a><br>
+      Shared database access, schema &amp; data explorer, and controlled migrations. Go modular monolith with a React SPA embedded into the binary.<br>
+      <sub><code>Go</code> <code>Chi</code> <code>React</code> <code>PostgreSQL</code> <code>MySQL</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b>⚡ Project B</b><br>
-      Deskripsi singkat project kedua Anda.<br><br>
-      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;logo=python&amp;logoColor=FFFFFF" alt="Python" />
+      <a href="https://github.com/bangedaw/sdn"><b>🛰️ NetBox-to-Containerlab CI</b></a><br>
+      Validates NetBox changes on an FRR router twin before writing results back, triggered by a FastAPI webhook.<br>
+      <sub><code>Python</code> <code>FastAPI</code> <code>Containerlab</code> <code>NetBox</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🎨 Project C</b><br>
-      Deskripsi singkat project ketiga Anda.<br><br>
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=FFFFFF" alt="React" />
+      <a href="https://github.com/bangedaw/Tubes2_BOELANGOSONK-V2"><b>🌳 DOM Tree Visualizer</b></a><br>
+      Traverses HTML elements by CSS selector with BFS and DFS, visualized as an interactive tree. Deployed with Docker on Azure.<br>
+      <sub><code>Go</code> <code>Gin</code> <code>React</code> <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b>✨ Your Next Project</b><br>
-      Tambahkan project lain yang ingin kamu highlight.
+      <a href="https://github.com/bangedaw/tubes2-algeo"><b>🌙 LunarShelf</b></a><br>
+      E-library with semantic search (LSA via SVD) and book cover similarity search (PCA).<br>
+      <sub><code>Go</code> <code>Gin</code> <code>React</code> <code>Linear Algebra</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bangedaw/tubes-os"><b>🎌 tapOS</b></a><br>
+      A small operating system kernel written from scratch.<br>
+      <sub><code>C</code> <code>x86 Assembly</code> <code>Makefile</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bangedaw/IF3170_G02_nutellabear"><b>🧠 Booking Cancellation Predictor</b></a><br>
+      Five ML models (KNN, decision tree, and more) implemented from scratch with NumPy.<br>
+      <sub><code>Python</code> <code>NumPy</code> <code>Jupyter</code></sub>
     </td>
   </tr>
 </table>
 
-> ✨ *Ganti kartu di atas dengan project yang sedang kamu bangun atau ingin kamu highlight.*
+<h3>📊 GitHub Stats</h3>
 
----
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bangedaw&include_all_commits=true&count_private=true&show_icons=true&line_height=20&theme=tokyonight&hide_border=true&bg_color=30,1a1b27,24283b" alt="edo's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangedaw&layout=compact&theme=tokyonight&hide_border=true&bg_color=30,1a1b27,24283b&hide=jupyter%20notebook,tex,makefile,shell,linker%20script&langs_count=8" alt="Top languages" />
+</p>
 
-## 🤝 Connect With Me
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bangedaw&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-<div align="center">
+<h3> 🤝🏻 Connect with Me </h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/bangedaw)
-[![Instagram](https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000)](https://instagram.com/bangedaw)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://x.com/bangedaw)
-[![Email](https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:bangedaw@example.com)
+<p align="center">
+&nbsp; <a href="https://github.com/bangedaw" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/github.png" width="50" /></a>
+<!-- TODO(edo): add LinkedIn / Instagram / email icons here -->
+</p>
 
-</div>
-
----
-
-<div align="center">
-
-### *"Simplicity is the soul of efficiency."*
-
-**Thanks for stopping by!** 🖤
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20views&color=7aa2f7&style=flat" alt="Profile views" />
+</p>
