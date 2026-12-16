@@ -61,15 +61,19 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📈 Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bangedaw&show_icons=true&theme=highcontrast&hide_border=true&count_private=true&include_all_commits=true&title_color=FFFFFF&text_color=A0A0A0&icon_color=FFFFFF&bg_color=000000&border_radius=8" alt="GitHub Stats" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bangedaw&bg_color=000000&color=FFFFFF&line=FFFFFF&point=A0A0A0&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=8" alt="Activity Graph" width="95%" />
 
-<br>
+<br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangedaw&layout=compact&theme=highcontrast&hide_border=true&title_color=FFFFFF&text_color=A0A0A0&bg_color=000000&border_radius=8" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/bangedaw/bangedaw/output/github-contribution-grid-snake.svg" width="95%" />
+</picture>
 
 </div>
 
