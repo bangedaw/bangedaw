@@ -81,13 +81,33 @@
 
 ## 📌 Featured Projects
 
-| Project | Description | Tech |
-|:--------|:------------|:----:|
-| [**Project A**](#) | Deskripsi singkat project pertama Anda. | `TypeScript` |
-| [**Project B**](#) | Deskripsi singkat project kedua Anda. | `Python` |
-| [**Project C**](#) | Deskripsi singkat project ketiga Anda. | `React` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🚀 Project A</b><br>
+      Deskripsi singkat project pertama Anda.<br><br>
+      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&amp;logo=typescript&amp;logoColor=FFFFFF" alt="TypeScript" />
+    </td>
+    <td width="50%" valign="top">
+      <b>⚡ Project B</b><br>
+      Deskripsi singkat project kedua Anda.<br><br>
+      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;logo=python&amp;logoColor=FFFFFF" alt="Python" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎨 Project C</b><br>
+      Deskripsi singkat project ketiga Anda.<br><br>
+      <img src="https://img.shields.io/badge/React-000000?style=flat-square&amp;logo=react&amp;logoColor=FFFFFF" alt="React" />
+    </td>
+    <td width="50%" valign="top">
+      <b>✨ Your Next Project</b><br>
+      Tambahkan project lain yang ingin kamu highlight.
+    </td>
+  </tr>
+</table>
 
-> ✨ *Ganti baris ini dengan project yang sedang kamu bangun atau ingin kamu highlight.*
+> ✨ *Ganti kartu di atas dengan project yang sedang kamu bangun atau ingin kamu highlight.*
 
 ---
 
