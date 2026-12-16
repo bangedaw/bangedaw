@@ -4,4 +4,39 @@
 
 *Developer | Builder | Enthusiast*
 
+<br>
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=bangedaw&theme=highcontrast&hide_border=true&card_width=100&side=left&border_radius=5)](https://git.io/streak-stats)
+[![Profile Views](https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20Views&color=black&style=flat-square&labelColor=000000)](https://komarev.com/ghpvc/?username=bangedaw)
+
 </div>
+
+---
+
+## 🧑‍💻 About Me
+
+- 🌱 Currently exploring **modern web development** and **AI integration**
+- 🎓 Studying **Computer Science** at ITB
+- 🔧 Building side projects, open-source contributions, and learning by doing
+- 🎯 Goal: Ship clean, reliable, and scalable software
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF)
+
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF)
+
+**Tools & DevOps**
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
