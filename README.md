@@ -54,3 +54,15 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangedaw&layout=compact&theme=highcontrast&hide_border=true&title_color=FFFFFF&text_color=A0A0A0&bg_color=000000&border_radius=8" alt="Top Languages" />
 
 </div>
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Tech |
+|:--------|:------------|:----:|
+| [**Project A**](#) | Deskripsi singkat project pertama Anda. | `TypeScript` |
+| [**Project B**](#) | Deskripsi singkat project kedua Anda. | `Python` |
+| [**Project C**](#) | Deskripsi singkat project ketiga Anda. | `React` |
+
+> ✨ *Ganti baris ini dengan project yang sedang kamu bangun atau ingin kamu highlight.*
