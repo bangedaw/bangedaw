@@ -16,30 +16,47 @@
 
 ## 🧑‍💻 About Me
 
-- 🌱 Currently exploring **modern web development** and **AI integration**
-- 🎓 Studying **Computer Science** at ITB
-- 🔧 Building side projects, open-source contributions, and learning by doing
-- 🎯 Goal: Ship clean, reliable, and scalable software
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      I'm a developer who enjoys turning ideas into clean, reliable software. I care about
+      thoughtful design, readable code, and shipping things that actually work.
+      <br><br>
+      Outside of code, I'm usually exploring new tools, contributing to open source, or
+      learning something that makes me a better engineer.
+    </td>
+    <td width="40%" valign="top">
+      <b>Currently</b><br>
+      🌱 Exploring modern web &amp; AI integration<br>
+      🎓 Computer Science @ ITB<br>
+      🔧 Building side projects<br>
+      🎯 Shipping scalable software
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFFFFF)
+
+![HTML5](https://img.shields.io/badge/HTML5-FFFFFF?style=for-the-badge&logo=html5&logoColor=000000)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFFFFF)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFFFFF?style=for-the-badge&logo=javascript&logoColor=000000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-FFFFFF?style=for-the-badge&logo=react&logoColor=000000)
 
 **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF)
+
+![Node.js](https://img.shields.io/badge/Node.js-FFFFFF?style=for-the-badge&logo=nodedotjs&logoColor=000000)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF)
 
-**Tools & DevOps**
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFFFFF)
+**Tools &amp; DevOps**
+
+![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=000000)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFFFFF)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FFFFFF)
+![Linux](https://img.shields.io/badge/Linux-FFFFFF?style=for-the-badge&logo=linux&logoColor=000000)
 ![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
 
 ---
