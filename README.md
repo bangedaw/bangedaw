@@ -6,7 +6,7 @@
 
 <br>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=bangedaw&theme=highcontrast&hide_border=true&card_width=100&side=left&border_radius=5)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=bangedaw&theme=highcontrast&hide_border=true&card_width=100&side=left&border_radius=5)](https://git.io/streak-stats)
 [![Profile Views](https://komarev.com/ghpvc/?username=bangedaw&label=Profile%20Views&color=black&style=flat-square&labelColor=000000)](https://komarev.com/ghpvc/?username=bangedaw)
 
 </div>
@@ -40,3 +40,17 @@
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFFFFF)
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FFFFFF)
 ![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bangedaw&show_icons=true&theme=highcontrast&hide_border=true&count_private=true&include_all_commits=true&title_color=FFFFFF&text_color=A0A0A0&icon_color=FFFFFF&bg_color=000000&border_radius=8" alt="GitHub Stats" />
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bangedaw&layout=compact&theme=highcontrast&hide_border=true&title_color=FFFFFF&text_color=A0A0A0&bg_color=000000&border_radius=8" alt="Top Languages" />
+
+</div>
