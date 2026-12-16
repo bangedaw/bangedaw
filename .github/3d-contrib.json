@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-cyberpunk.svg",
+  "backgroundColor": "#0d0221",
+  "foregroundColor": "#f2f2ff",
+  "strongColor": "#ff2a6d",
+  "weakColor": "#9d4edd",
+  "radarColor": "#05d9e8",
+  "growingAnimation": true,
+  "contribColors": ["#1a0b3d", "#5a189a", "#05d9e8", "#ff2a6d", "#f9f002"]
+}

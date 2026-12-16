@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" fill="none">
+<style>
+.cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.sweep{animation:sweep 4s linear infinite}@keyframes sweep{from{transform:translateY(-60px)}to{transform:translateY(344px)}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="8"/>
+</filter>
+<clipPath id="c0"><rect x="30" y="48" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;96;96;0" keyTimes="0;0.0333;0.0533;0.95;1"/></rect></clipPath>
+<clipPath id="c1"><rect x="30" y="78" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;478;478;0" keyTimes="0;0.0672;0.0867;0.95;1"/></rect></clipPath>
+<clipPath id="c2"><rect x="30" y="108" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;168;168;0" keyTimes="0;0.1117;0.1550;0.95;1"/></rect></clipPath>
+<clipPath id="c3"><rect x="30" y="138" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;405;405;0" keyTimes="0;0.1689;0.1883;0.95;1"/></rect></clipPath>
+<clipPath id="c4"><rect x="30" y="168" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;529;529;0" keyTimes="0;0.2133;0.2328;0.95;1"/></rect></clipPath>
+<clipPath id="c5"><rect x="30" y="198" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;498;498;0" keyTimes="0;0.2578;0.2772;0.95;1"/></rect></clipPath>
+<clipPath id="c6"><rect x="30" y="228" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;179;179;0" keyTimes="0;0.3022;0.3489;0.95;1"/></rect></clipPath>
+<clipPath id="c7"><rect x="30" y="258" height="30" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" values="0;0;508;508;0" keyTimes="0;0.3628;0.3822;0.95;1"/></rect></clipPath>
+<linearGradient id="tsw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05d9e8" stop-opacity="0"/><stop offset=".5" stop-color="#05d9e8" stop-opacity=".07"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="342" rx="14" fill="#0d0221" stroke="#05d9e8" stroke-opacity=".6" stroke-width="2"/>
+<rect x="1" y="1" width="998" height="38" rx="14" fill="#1a0b3d"/><rect x="1" y="26" width="998" height="13" fill="#1a0b3d"/>
+<circle cx="26" cy="20" r="6.5" fill="#ff2a6d"/>
+<circle cx="48" cy="20" r="6.5" fill="#f9f002"/>
+<circle cx="70" cy="20" r="6.5" fill="#05d9e8"/>
+<text x="500.0" y="25" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="14" fill="#f2f2ff" opacity=".6">edo@itb: ~/profile</text>
+<text x="34" y="70" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c0)"><tspan fill="#ff2a6d" font-weight="700">$ </tspan><tspan fill="#f2f2ff">whoami</tspan></text>
+<text x="34" y="100" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c1)"><tspan fill="#05d9e8">edo  ·  informatics @ ITB '24  ·  bandung, ID</tspan></text>
+<text x="34" y="130" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c2)"><tspan fill="#ff2a6d" font-weight="700">$ </tspan><tspan fill="#f2f2ff">cat focus.txt</tspan></text>
+<text x="34" y="160" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c3)"><tspan fill="#f9f002">▸ full-stack    </tspan><tspan fill="#05d9e8"> Go + React/TypeScript</tspan></text>
+<text x="34" y="190" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c4)"><tspan fill="#f9f002">▸ machine learn </tspan><tspan fill="#05d9e8"> PyTorch · boosting · transformers</tspan></text>
+<text x="34" y="220" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c5)"><tspan fill="#f9f002">▸ low-level     </tspan><tspan fill="#05d9e8"> wrote a toy OS kernel in C/asm</tspan></text>
+<text x="34" y="250" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c6)"><tspan fill="#ff2a6d" font-weight="700">$ </tspan><tspan fill="#f2f2ff">now --building</tspan></text>
+<text x="34" y="280" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" xml:space="preserve" clip-path="url(#c7)"><tspan fill="#05d9e8">NetBox → Containerlab CI  (network digital twin)</tspan></text>
+<text x="34" y="310" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="17" font-weight="700" fill="#ff2a6d">$ <tspan class="cur" fill="#f9f002">█</tspan></text>
+<rect class="sweep" x="2" y="0" width="996" height="60" fill="url(#tsw)"/>
+</svg>

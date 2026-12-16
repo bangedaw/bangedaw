@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="64" viewBox="0 0 1000 64" fill="none">
+<style>
+.cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.fl{animation:fl 5s linear infinite}@keyframes fl{0%,60%,64%,100%{opacity:1}62%{opacity:.4}}
+.dot{animation:run 3.2s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateX(714px);opacity:0}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="276.5" y1="0" x2="990" y2="0"><stop offset="0" stop-color="#ff2a6d"/><stop offset=".5" stop-color="#9d4edd"/><stop offset="1" stop-color="#05d9e8" stop-opacity="0"/></linearGradient></defs>
+<path d="M4 14 L14 4 M4 50 L14 60" stroke="#05d9e8" stroke-width="2"/>
+<text class="fl" x="26" y="42" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="26" font-weight="800" letter-spacing="2" fill="#f2f2ff" filter="url(#glow)"><tspan fill="#ff2a6d">05</tspan><tspan fill="#05d9e8"> // </tspan>CONNECT<tspan class="cur" fill="#f9f002">█</tspan></text>
+<line x1="276.5" y1="33" x2="990" y2="33" stroke="url(#ln)" stroke-width="2"/>
+<circle class="dot" cx="276.5" cy="33" r="4" fill="#f9f002" filter="url(#glow)"/>
+</svg>

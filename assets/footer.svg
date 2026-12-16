@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" fill="none">
+<style>
+.w1{animation:mv 14s linear infinite}.w2{animation:mv 9s linear infinite reverse}.w3{animation:mv 6s linear infinite}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+.fl{animation:fl 3s steps(1) infinite}@keyframes fl{0%,70%{opacity:1}72%{opacity:.3}74%,100%{opacity:1}}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="8"/>
+</filter>
+<linearGradient id="fw" x1="0" x2="1"><stop offset="0" stop-color="#05d9e8"/><stop offset=".5" stop-color="#ff2a6d"/><stop offset="1" stop-color="#f9f002"/></linearGradient></defs>
+<path class="w1" d="M0 70 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 q62.5 -16 125.0 0 t125.0 0 V150 H0 Z" fill="url(#fw)" opacity=".25"/>
+<path class="w2" d="M0 88 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 q50.0 -12 100.0 0 t100.0 0 V150 H0 Z" fill="url(#fw)" opacity=".45"/>
+<path class="w3" d="M0 104 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 q40.0 -9 80.0 0 t80.0 0 V150 H0 Z" fill="#1a0b3d"/>
+<text x="500.0" y="136" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Consolas,monospace" font-size="14" letter-spacing="5" fill="#05d9e8" class="fl">// END_OF_TRANSMISSION</text>
+</svg>
